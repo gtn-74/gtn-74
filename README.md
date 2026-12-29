@@ -29,8 +29,8 @@ I work as a front-end engineer for the temporary staffing division of an SES com
   <tr>
     <td>
       <!--START_SECTION:lapras-card-->
-<p align="center"><a href="https://lapras.com/public/DJFNI65" target="_blank" rel="noopener noreferrer"><img alt="DJFNI65のLAPRASでのスコアは次の通りです: エンジニアリング: 3.45 / 5.0, ビジネス: 3.48 / 5.0, インフルエンス: 3.33 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.45&b=3.48&i=3.33&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=ja" width="400" ></a>  
-Last Updated on 12/28/2026, 3:44:17 AM</p>
+<p align="center"><a href="https://lapras.com/public/DJFNI65" target="_blank" rel="noopener noreferrer"><img alt="DJFNI65のLAPRASでのスコアは次の通りです: エンジニアリング: 3.46 / 5.0, ビジネス: 3.48 / 5.0, インフルエンス: 3.33 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.46&b=3.48&i=3.33&b1=%23020E27&b2=%230E5593&i1=%23030E21&i2=%231688BF&l=ja" width="400" ></a>  
+Last Updated on 12/29/2026, 5:08:24 AM</p>
 <!--END_SECTION:lapras-card-->
     </td>
     <td>
